@@ -23,9 +23,7 @@ export default {
 
                 <div class="intro-content">
 
-                    <h1 class="hero-title">
-                        ${CONFIG.book.title}
-                    </h1>
+                    
 
                     <p
                         id="storyText"

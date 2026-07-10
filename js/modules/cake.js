@@ -89,11 +89,11 @@ blow(router){
 
 		try { new Balloons().launch(); } catch (e) { console.error(e); }
 
-		setTimeout(() => {
+		// setTimeout(() => {
 
-			try { alert("🎵 Happy Birthday Pallavi!"); } catch (e) { console.error(e); }
+		// 	try { alert("🎵 Happy Birthday Pallavi!"); } catch (e) { console.error(e); }
 
-		}, 1200);
+		// }, 1200);
 
 		setTimeout(() => {
 

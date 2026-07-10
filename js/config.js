@@ -33,7 +33,7 @@ export const CONFIG = {
 
         subtitle: "A Journey Through Thoughts & Emotions",
 
-        cover: "images/photo1.jpg",
+        cover: "images/cover.png",
 
         pdf: "assets/book.pdf",
 
@@ -41,7 +41,7 @@ export const CONFIG = {
 
         publishDate: "2026",
 
-        pages: 120
+        pages: 50
 
     },
 
