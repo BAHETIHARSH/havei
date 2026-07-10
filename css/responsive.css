@@ -1,0 +1,19 @@
+/* Responsive overrides for smaller screens */
+
+@media (max-width: 900px) {
+
+  html { font-size: 15px; }
+
+  .cake-container { padding: 18px; }
+
+  .scene { padding: 12px; }
+
+}
+
+@media (max-width: 480px) {
+
+  html { font-size: 14px; }
+
+  .cake-title { font-size: 1.2rem; }
+
+}

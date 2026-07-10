@@ -1,0 +1,191 @@
+/* ===========================================================
+   RESET.CSS
+   -----------------------------------------------------------
+   Project : Pallavi's Poetic Pallet
+   Author  : ChatGPT
+   =========================================================== */
+
+/* Box sizing */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* HTML */
+
+html{
+    scroll-behavior:smooth;
+    text-size-adjust:100%;
+}
+
+/* Body */
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    background:#050816;
+    color:#ffffff;
+    font-family:'Poppins',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+/* Images */
+
+img{
+    display:block;
+    max-width:100%;
+    user-select:none;
+    pointer-events:none;
+}
+
+/* SVG */
+
+svg{
+    display:block;
+}
+
+/* Video */
+
+video{
+    display:block;
+    max-width:100%;
+}
+
+/* Buttons */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font:inherit;
+
+    color:inherit;
+
+}
+
+/* Links */
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+/* Lists */
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+/* Inputs */
+
+input,
+textarea,
+select{
+
+    font:inherit;
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+}
+
+/* Tables */
+
+table{
+
+    border-collapse:collapse;
+
+    border-spacing:0;
+
+}
+
+/* Headings */
+
+h1,h2,h3,h4,h5,h6{
+
+    font-weight:normal;
+
+}
+
+/* Paragraph */
+
+p{
+
+    line-height:1.7;
+
+}
+
+/* Canvas */
+
+canvas{
+
+    display:block;
+
+}
+
+/* Selection */
+
+::selection{
+
+    background:#D4AF37;
+    color:#050816;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0b1020;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#D4AF37;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#f2c94c;
+
+}
+
+/* Focus */
+
+:focus-visible{
+
+    outline:2px solid #D4AF37;
+
+    outline-offset:4px;
+
+}

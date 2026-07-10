@@ -1,0 +1,205 @@
+/* ==========================================================
+   CAKE SCENE
+   ========================================================== */
+
+#scene-cake{
+
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at top,
+    #20122d 0%,
+    #120b1c 40%,
+    #050816 100%);
+
+}
+
+/* Content */
+
+.cake-container{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* Title */
+
+.cake-title{
+
+    font-family:var(--font-heading);
+
+    font-size:3rem;
+
+    color:var(--color-primary);
+
+    margin-bottom:40px;
+
+}
+
+/* Cake */
+
+.cake{
+
+    position:relative;
+
+    width:260px;
+
+    height:220px;
+
+}
+
+/* Layers */
+
+.layer{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    border-radius:18px;
+
+}
+
+.layer1{
+
+    bottom:0;
+
+    width:250px;
+
+    height:70px;
+
+    background:#F8C8DC;
+
+}
+
+.layer2{
+
+    bottom:65px;
+
+    width:210px;
+
+    height:60px;
+
+    background:#FFD6E8;
+
+}
+
+.layer3{
+
+    bottom:120px;
+
+    width:170px;
+
+    height:55px;
+
+    background:#FFF2FA;
+
+}
+
+/* Candle */
+
+.candle{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    top:-20px;
+
+    width:12px;
+
+    height:60px;
+
+    background:#fff;
+
+    border-radius:10px;
+
+}
+
+/* Flame */
+
+.flame{
+
+    position:absolute;
+
+    left:-20%;
+
+    transform:translateX(-50%);
+
+    top:-16px;
+
+    width:18px;
+
+    height:26px;
+
+    border-radius:50%;
+
+    background:orange;
+
+    box-shadow:
+
+    0 0 20px orange,
+
+    0 0 50px gold;
+
+    animation:
+
+    glow 1s infinite,
+
+    float 1.4s infinite;
+
+}
+
+/* Smoke */
+
+.smoke{
+
+    position:absolute;
+
+    left:50%;
+
+    top:-30px;
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:#ccc;
+
+    opacity:0;
+
+}
+
+.smoke.show{
+
+    animation:smoke 2.5s forwards;
+
+}
+
+/* Buttons */
+
+.cake-actions{
+
+    margin-top:60px;
+
+    display:flex;
+
+    gap:20px;
+
+}

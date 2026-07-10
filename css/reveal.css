@@ -1,0 +1,249 @@
+/* ==========================================================
+   REVEAL SCENES
+   ========================================================== */
+
+#scene-countdown,
+#scene-gift,
+#scene-book{
+
+    overflow:scroll;
+    justify-content:start;
+    background:
+    radial-gradient(circle,#0d162c,#050816);
+
+}
+
+/* Countdown */
+
+.countdown-container{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+}
+
+.count-number{
+
+    font-size:12rem;
+
+    font-family:var(--font-heading);
+
+    color:var(--color-primary);
+
+    text-shadow:
+
+        0 0 20px gold,
+        0 0 80px gold;
+
+    animation:
+
+        zoomIn .6s,
+        pulse .8s infinite;
+
+}
+
+/* Gift */
+
+.gift-container{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+}
+
+.gift-box{
+
+    position:relative;
+
+    width:260px;
+
+    height:260px;
+
+    cursor:pointer;
+
+    transition:.5s;
+
+}
+
+.gift-box:hover{
+
+    transform:scale(1.05);
+
+}
+
+.box-base{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+
+    height:180px;
+
+    background:#d62839;
+
+    border-radius:10px;
+
+}
+
+.box-lid{
+
+    position:absolute;
+
+    top:0;
+
+    width:100%;
+
+    height:70px;
+
+    background:#ef233c;
+
+    transition:1s;
+
+    transform-origin:bottom;
+
+}
+
+.ribbon-v{
+
+    position:absolute;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:30px;
+
+    height:100%;
+
+    background:gold;
+
+}
+
+.ribbon-h{
+
+    position:absolute;
+
+    top:22px;
+
+    width:100%;
+
+    height:26px;
+
+    background:gold;
+
+}
+
+.box-lid.open{
+
+    transform:
+
+        translateY(-80px)
+
+        rotate(-25deg);
+
+}
+
+/* Flash */
+
+.flash{
+
+    position:fixed;
+
+    inset:0;
+
+    background:white;
+
+    opacity:0;
+
+    pointer-events:none;
+
+}
+
+.flash.show{
+
+    animation:flashAnim .8s;
+
+}
+
+/* Book Reveal */
+
+.book-container{
+
+    width:100%;
+    /* height:100%; */
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+}
+
+.book-cover{
+
+    width:320px;
+
+    border-radius:15px;
+
+    box-shadow:
+
+    0 20px 80px rgba(0,0,0,.5);
+
+    animation:
+
+        zoomIn 1.5s,
+
+        float 5s infinite;
+
+}
+
+.book-title{
+
+    margin-top:35px;
+
+    font-family:var(--font-heading);
+
+    font-size:3rem;
+
+    color:gold;
+
+}
+
+.book-sub{
+
+    margin-top:10px;
+
+    color:#ddd;
+
+}
+
+/* Flash Animation */
+
+@keyframes flashAnim{
+
+0%{opacity:0;}
+
+30%{opacity:1;}
+
+100%{opacity:0;}
+
+}

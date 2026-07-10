@@ -1,0 +1,199 @@
+/* ==========================================================
+   VARIABLES.CSS
+   Global Design System
+   ========================================================== */
+
+:root{
+
+    /* --------------------------------------------------
+       COLORS
+    -------------------------------------------------- */
+
+    --color-bg: #050816;
+    --color-surface: #0D1B2A;
+    --color-surface-light: #16283D;
+
+    --color-primary: #D4AF37;
+    --color-primary-light: #F5D66A;
+    --color-primary-dark: #8F6A00;
+
+    --color-secondary: #7F5AF0;
+
+    --color-white: #FFFFFF;
+    --color-text: #EAEAEA;
+    --color-muted: #B0B0B0;
+
+    --color-success: #42D392;
+    --color-danger: #FF5A5F;
+
+    /* --------------------------------------------------
+       GRADIENTS
+    -------------------------------------------------- */
+
+    --gradient-night:
+        linear-gradient(
+            180deg,
+            #050816 0%,
+            #09111f 30%,
+            #10233f 100%
+        );
+
+    --gradient-gold:
+        linear-gradient(
+            135deg,
+            #FFF4C4,
+            #F6D365,
+            #D4AF37
+        );
+
+    --gradient-card:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.08),
+            rgba(255,255,255,.02)
+        );
+
+    /* --------------------------------------------------
+       TYPOGRAPHY
+    -------------------------------------------------- */
+
+    --font-heading: "Cinzel", serif;
+    --font-body: "Poppins", sans-serif;
+
+    --fs-xs: .75rem;
+    --fs-sm: .9rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.2rem;
+    --fs-xl: 1.6rem;
+    --fs-2xl: 2.5rem;
+    --fs-3xl: 3.5rem;
+    --fs-4xl: 5rem;
+
+    /* --------------------------------------------------
+       SPACING
+    -------------------------------------------------- */
+
+    --space-1:4px;
+    --space-2:8px;
+    --space-3:12px;
+    --space-4:16px;
+    --space-5:24px;
+    --space-6:32px;
+    --space-7:48px;
+    --space-8:64px;
+    --space-9:96px;
+
+    /* --------------------------------------------------
+       BORDER RADIUS
+    -------------------------------------------------- */
+
+    --radius-sm:8px;
+    --radius-md:16px;
+    --radius-lg:24px;
+    --radius-xl:40px;
+    --radius-round:999px;
+
+    /* --------------------------------------------------
+       SHADOWS
+    -------------------------------------------------- */
+
+    --shadow-sm:
+        0 4px 10px rgba(0,0,0,.25);
+
+    --shadow-md:
+        0 10px 25px rgba(0,0,0,.35);
+
+    --shadow-lg:
+        0 20px 50px rgba(0,0,0,.45);
+
+    --shadow-gold:
+        0 0 25px rgba(212,175,55,.5);
+
+    --shadow-glow:
+        0 0 50px rgba(212,175,55,.75);
+
+    /* --------------------------------------------------
+       GLASS EFFECT
+    -------------------------------------------------- */
+
+    --glass-bg:
+        rgba(255,255,255,.08);
+
+    --glass-border:
+        rgba(255,255,255,.18);
+
+    --blur:18px;
+
+    /* --------------------------------------------------
+       TRANSITIONS
+    -------------------------------------------------- */
+
+    --fast:.25s;
+    --normal:.45s;
+    --slow:.8s;
+    --very-slow:1.4s;
+
+    /* --------------------------------------------------
+       Z INDEX
+    -------------------------------------------------- */
+
+    --z-loader:9999;
+    --z-overlay:9000;
+    --z-modal:8000;
+    --z-particles:10;
+    --z-content:100;
+
+    /* --------------------------------------------------
+       LAYOUT
+    -------------------------------------------------- */
+
+    --container:1200px;
+
+}
+
+/* ==========================================================
+   DARK THEME HELPERS
+   ========================================================== */
+
+body{
+
+    background:var(--gradient-night);
+    color:var(--color-text);
+
+    font-family:var(--font-body);
+
+}
+
+/* ==========================================================
+   COMMON TITLES
+   ========================================================== */
+
+.heading{
+
+    font-family:var(--font-heading);
+
+    color:var(--color-primary);
+
+    letter-spacing:2px;
+
+}
+
+.subheading{
+
+    color:var(--color-muted);
+
+    font-size:var(--fs-lg);
+
+}
+
+.gold{
+
+    color:var(--color-primary);
+
+}
+
+.center{
+
+    text-align:center;
+
+}

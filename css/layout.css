@@ -1,0 +1,332 @@
+/* ==========================================================
+   LAYOUT.CSS
+   Core Layout & Scene Management
+   ========================================================== */
+
+/* ---------- BODY ---------- */
+
+body {
+    overflow: hidden;
+    background: var(--gradient-night);
+}
+
+/* ---------- APP ---------- */
+
+#app {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ---------- SCENES ---------- */
+
+.scene {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: var(--space-6);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition:
+        opacity var(--slow),
+        transform var(--slow),
+        visibility var(--slow);
+
+    transform: scale(1.03);
+
+    z-index: 20;
+}
+
+.scene.active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+/* ---------- CONTAINER ---------- */
+
+.container {
+
+    width: min(100%, var(--container));
+
+    margin: auto;
+
+}
+
+/* ---------- FLEX ---------- */
+
+.flex {
+    display: flex;
+}
+
+.flex-center {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.column {
+
+    flex-direction: column;
+
+}
+
+.row {
+
+    flex-direction: row;
+
+}
+
+.space-between {
+
+    justify-content: space-between;
+
+}
+
+.gap-sm {
+
+    gap: var(--space-3);
+
+}
+
+.gap-md {
+
+    gap: var(--space-5);
+
+}
+
+.gap-lg {
+
+    gap: var(--space-7);
+
+}
+
+/* ---------- LOADER ---------- */
+
+#loader {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: var(--gradient-night);
+
+    z-index: var(--z-loader);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+
+}
+
+.loader-logo {
+
+    font-size: 80px;
+
+    margin-bottom: var(--space-5);
+
+    animation: float 3s ease-in-out infinite;
+
+}
+
+.loader-bar {
+
+    width: 320px;
+
+    height: 8px;
+
+    background: rgba(255,255,255,.15);
+
+    border-radius: var(--radius-round);
+
+    overflow: hidden;
+
+    margin-top: var(--space-5);
+
+}
+
+#loader-progress {
+
+    width: 0%;
+
+    height: 100%;
+
+    background: var(--gradient-gold);
+
+}
+
+/* ---------- PARTICLE CANVAS ---------- */
+
+#particleCanvas {
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    pointer-events: none;
+
+    z-index: var(--z-particles);
+
+}
+
+/* ---------- OVERLAY ---------- */
+
+#overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,.55);
+
+    backdrop-filter: blur(10px);
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition: opacity .6s;
+
+    z-index: var(--z-overlay);
+
+}
+
+#overlay.show {
+
+    opacity: 1;
+
+}
+
+/* ---------- TITLES ---------- */
+
+.hero-title {
+
+    font-family: var(--font-heading);
+
+    font-size: clamp(3rem, 6vw, 5rem);
+
+    color: var(--color-primary);
+
+    text-align: center;
+
+    text-shadow: var(--shadow-glow);
+
+}
+
+.hero-subtitle {
+
+    font-size: var(--fs-lg);
+
+    color: var(--color-muted);
+
+    margin-top: var(--space-4);
+
+    text-align: center;
+
+    max-width: 700px;
+
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn {
+
+    margin-top: var(--space-7);
+
+    padding: 16px 34px;
+
+    border-radius: var(--radius-round);
+
+    background: var(--gradient-gold);
+
+    color: #111;
+
+    font-weight: 600;
+
+    transition: transform var(--fast),
+                box-shadow var(--fast);
+
+    box-shadow: var(--shadow-gold);
+
+}
+
+.btn:hover {
+
+    transform: translateY(-4px) scale(1.04);
+
+    box-shadow: var(--shadow-glow);
+
+}
+
+.btn:active {
+
+    transform: scale(.96);
+
+}
+
+/* ---------- GLASS CARD ---------- */
+
+.glass {
+
+    background: var(--glass-bg);
+
+    border: 1px solid var(--glass-border);
+
+    backdrop-filter: blur(var(--blur));
+
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-lg);
+
+    padding: var(--space-6);
+
+}
+
+/* ---------- UTILITIES ---------- */
+
+.hidden {
+
+    display: none !important;
+
+}
+
+.fade-out {
+
+    opacity: 0 !important;
+
+}
+
+.text-center {
+
+    text-align: center;
+
+}
+
+.fullscreen {
+
+    width: 100vw;
+
+    height: 100vh;
+
+}

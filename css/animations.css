@@ -1,0 +1,462 @@
+/* ==========================================================
+   ANIMATIONS.CSS
+   Global Animation Library
+   ========================================================== */
+
+/* ------------------------------
+   Fade Animations
+------------------------------ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+/* ------------------------------
+   Float
+------------------------------ */
+
+@keyframes float {
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-18px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* ------------------------------
+   Glow
+------------------------------ */
+
+@keyframes glow {
+
+    0%{
+        box-shadow:0 0 5px rgba(212,175,55,.3);
+    }
+
+    50%{
+        box-shadow:
+            0 0 25px rgba(212,175,55,.8),
+            0 0 60px rgba(212,175,55,.5);
+    }
+
+    100%{
+        box-shadow:0 0 5px rgba(212,175,55,.3);
+    }
+
+}
+
+/* ------------------------------
+   Pulse
+------------------------------ */
+
+@keyframes pulse {
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.06);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+/* ------------------------------
+   Slide Up
+------------------------------ */
+
+@keyframes slideUp {
+
+    from{
+
+        transform:translateY(60px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ------------------------------
+   Slide Down
+------------------------------ */
+
+@keyframes slideDown {
+
+    from{
+
+        transform:translateY(-60px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ------------------------------
+   Zoom In
+------------------------------ */
+
+@keyframes zoomIn {
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.5);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ------------------------------
+   Zoom Out
+------------------------------ */
+
+@keyframes zoomOut {
+
+    from{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:scale(0);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ------------------------------
+   Rotate Slow
+------------------------------ */
+
+@keyframes rotateSlow {
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/* ------------------------------
+   Twinkle
+------------------------------ */
+
+@keyframes twinkle {
+
+    0%{
+
+        opacity:.3;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:.4;
+
+    }
+
+}
+
+/* ------------------------------
+   Blink Cursor
+------------------------------ */
+
+@keyframes blink {
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+/* ------------------------------
+   Shake
+------------------------------ */
+
+@keyframes shake {
+
+    10%{transform:translateX(-5px);}
+    20%{transform:translateX(5px);}
+    30%{transform:translateX(-5px);}
+    40%{transform:translateX(5px);}
+    50%{transform:translateX(-5px);}
+    60%{transform:translateX(5px);}
+    100%{transform:translateX(0);}
+
+}
+
+/* ------------------------------
+   Firework Pop
+------------------------------ */
+
+@keyframes explode {
+
+    from{
+
+        transform:scale(.2);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+/* ------------------------------
+   Balloon Rise
+------------------------------ */
+
+@keyframes balloon {
+
+    from{
+
+        transform:translateY(100vh);
+
+    }
+
+    to{
+
+        transform:translateY(-150vh);
+
+    }
+
+}
+
+/* ------------------------------
+   Falling Confetti
+------------------------------ */
+
+@keyframes confetti {
+
+    from{
+
+        transform:
+            translateY(-100px)
+            rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+            translateY(120vh)
+            rotate(720deg);
+
+    }
+
+}
+
+/* ------------------------------
+   Sparkle
+------------------------------ */
+
+@keyframes sparkle {
+
+    0%{
+
+        opacity:.2;
+
+        transform:scale(.5);
+
+    }
+
+    50%{
+
+        opacity:1;
+
+        transform:scale(1.2);
+
+    }
+
+    100%{
+
+        opacity:.2;
+
+        transform:scale(.5);
+
+    }
+
+}
+
+/* ==========================================================
+   Utility Classes
+   ========================================================== */
+
+.fade-in{
+    animation:fadeIn .8s forwards;
+}
+
+.fade-out{
+    animation:fadeOut .8s forwards;
+}
+
+.float{
+    animation:float 4s ease-in-out infinite;
+}
+
+.glow{
+    animation:glow 2.5s infinite;
+}
+
+.pulse{
+    animation:pulse 2s infinite;
+}
+
+.slide-up{
+    animation:slideUp 1s forwards;
+}
+
+.slide-down{
+    animation:slideDown 1s forwards;
+}
+
+.zoom-in{
+    animation:zoomIn .8s forwards;
+}
+
+.zoom-out{
+    animation:zoomOut .8s forwards;
+}
+
+.rotate{
+    animation:rotateSlow 25s linear infinite;
+}
+
+.twinkle{
+    animation:twinkle 2s infinite;
+}
+
+.shake{
+    animation:shake .5s;
+}
+
+.explode{
+    animation:explode .8s forwards;
+}
+
+.sparkle{
+    animation:sparkle 1.8s infinite;
+}
+
+/* Smoke */
+@keyframes smoke {
+    0% {
+        opacity: .8;
+        transform: translate(-50%,0) scale(.5);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%,-80px) scale(2);
+    }
+}
+
+.confetti-piece {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 14px;
+    animation: confetti 4s linear forwards;
+    z-index: 9999;
+}
+
+.balloon {
+    position: fixed;
+    bottom: -120px;
+    width: 40px;
+    height: 55px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fff, #ff5fa2);
+    animation: balloon 8s linear forwards;
+    z-index: 9998;
+}
+
+.balloon::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 55px;
+    width: 2px;
+    height: 60px;
+    background: rgba(255,255,255,.6);
+}
