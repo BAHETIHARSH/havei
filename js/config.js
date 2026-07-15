@@ -51,43 +51,41 @@ export const CONFIG = {
 
     intro: [
 
-        "Some birthdays are simply celebrated...",
+    "Every birthday is a celebration of love, laughter, and beautiful memories.",
 
-        "Some birthdays change everything...",
+    "Today is all about someone who makes our lives brighter every single day.",
 
-        "Tonight...",
+    "May this year bring endless happiness, dreams, and unforgettable moments.",
 
-        "A dream becomes reality.",
+    "So let the celebrations begin...",
 
-        "Welcome to the beginning of your journey."
-
-    ],
+],
 
     /* -------------------------------------------------------
        MEMORIES
     ------------------------------------------------------- */
 
-    memories: [
+ memories: [
 
-        {
-            image: "images/photo1.jpg",
-            title: "Little Dreamer",
-            text: "Every great journey begins with imagination."
-        },
+    {
+        image: "images/1.jpeg",
+        title: "Partners Forever ❤️",
+        text: "Every smile, every laugh, every memory is more special because we shared it together."
+    },
 
-        {
-            image: "images/photo2.jpg",
-            title: "Growing Up",
-            text: "Every year added another beautiful chapter."
-        },
+    {
+        image: "images/2.jpeg",
+        title: "Our Rakhi Bond 🪢",
+        text: "A bond of love, trust, and endless support that grows stronger with every passing year."
+    },
 
-        {
-            image: "images/photo3.jpg",
-            title: "The Writer",
-            text: "Words slowly became poetry."
-        }
+    {
+        image: "images/3.jpeg",
+        title: "The Lakshmi of Our Home 🪔",
+        text: "Your warmth, kindness, and smile fill our home with happiness every single day."
+    }
 
-    ],
+],
 
     /* -------------------------------------------------------
        COUNTDOWN

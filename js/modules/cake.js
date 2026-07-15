@@ -1,7 +1,28 @@
+import CONFIG from "../config.js";
 import Confetti from "../components/confetti.js";
 import Balloons from "../components/balloons.js";
 
 export default{
+
+playSound(soundSrc){
+
+	const player=document.getElementById("effectPlayer");
+
+	if(!player)return;
+
+	player.preload="auto";
+	player.pause();
+	player.currentTime=0;
+	player.src=soundSrc;
+	player.volume=CONFIG.music.volume;
+	player.load();
+	player.play().catch(err=>{
+
+		console.warn("Audio play failed:", err);
+
+	});
+
+},
 
 render(container,router){
 
@@ -10,7 +31,7 @@ container.innerHTML=`
 <div class="cake-container">
 
 <h1 class="cake-title">
-🎂 Happy Birthday Pallavi
+🎂 Happy Birthday 
 </h1>
 
 <div class="cake">
@@ -44,6 +65,8 @@ id="blow">
 </div>
 
 `;
+
+		this.playSound(CONFIG.music.birthday);
 
 		const blowBtn = container.querySelector("#blow");
 
@@ -89,13 +112,13 @@ blow(router){
 
 		try { new Balloons().launch(); } catch (e) { console.error(e); }
 
-		// setTimeout(() => {
-
-		// 	try { alert("🎵 Happy Birthday Pallavi!"); } catch (e) { console.error(e); }
-
-		// }, 1200);
-
 		setTimeout(() => {
+
+			const player=document.getElementById("effectPlayer");
+			if(player){
+				player.pause();
+				player.currentTime=0;
+			}
 
 			console.log('Cake: calling router.next()');
 

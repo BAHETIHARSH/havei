@@ -66,8 +66,9 @@
 }
 
 .memory-image{
+height: 340px;
+    width: 340px;
 
-    width:340px;
 
 
     border-radius:20px;

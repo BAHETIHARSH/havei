@@ -57,6 +57,8 @@ class App {
             }
         };
 
+        startMusic();
+
         document.addEventListener("click", startMusic, { once: true });
         document.addEventListener("touchstart", startMusic, { once: true });
         document.addEventListener("keydown", startMusic, { once: true });

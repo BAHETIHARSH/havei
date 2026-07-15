@@ -34,7 +34,7 @@ export default {
                         id="beginJourney"
                         class="btn hidden">
 
-                        ✨ Begin The Journey
+                        ✨ Begin The Celebration ✨
 
                     </button>
 
