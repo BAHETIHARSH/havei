@@ -25,7 +25,9 @@ export default class Router {
 
             book: document.getElementById("scene-book"),
 
-            author: document.getElementById("scene-author")
+            author: document.getElementById("scene-author"),
+
+            flipbook: document.getElementById("scene-flipbook")
 
         };
 
@@ -151,6 +153,15 @@ export default class Router {
 
                 break;
 
+            case "flipbook":
+
+                const Flipbook =
+                    (await import("./modules/flipbook.js")).default;
+
+                Flipbook.render(this.scenes.flipbook, this);
+
+                break;
+
         }
 
     }
@@ -175,7 +186,9 @@ export default class Router {
 
             "book",
 
-            "author"
+            "author",
+
+            "flipbook"
 
         ];
 
@@ -212,7 +225,9 @@ export default class Router {
 
             "book",
 
-            "author"
+            "author",
+
+            "flipbook"
 
         ];
 

@@ -35,13 +35,50 @@ export const CONFIG = {
 
         cover: "images/cover.png",
 
+        coverImage: "images/cover.png",
+
+        backCoverImage: "images/cover.png",
+
         pdf: "assets/book.pdf",
 
         edition: "First Edition",
 
         publishDate: "2026",
 
-        pages: 50
+        pages: 50,
+
+        spreads: [
+            {
+                left: {
+                    image: "images/1.jpeg",
+                    caption: "A Quiet Beginning"
+                },
+                right: {
+                    image: "images/2.jpeg",
+                    caption: "A Gentle Whisper"
+                }
+            },
+            {
+                left: {
+                    image: "images/2.jpeg",
+                    caption: "Echoes of Laughter"
+                },
+                right: {
+                    image: "images/3.jpeg",
+                    caption: "Threads of Friendship"
+                }
+            },
+            {
+                left: {
+                    image: "images/3.jpeg",
+                    caption: "Dreams Awake"
+                },
+                right: {
+                    image: "images/1.jpeg",
+                    caption: "Forever Yours"
+                }
+            }
+        ]
 
     },
 

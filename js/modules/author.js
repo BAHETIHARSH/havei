@@ -2,9 +2,9 @@ import CONFIG from "../config.js";
 
 export default {
 
-render(container){
+    render(container, router){
 
-container.innerHTML=`
+        container.innerHTML=`
 
 <div class="author-page">
 
@@ -81,14 +81,13 @@ ${CONFIG.book.pages}
 
 <div class="action-buttons">
 
-<a
+<button
 class="btn"
-href="${CONFIG.book.pdf}"
-target="_blank">
+ id="readBookBtn">
 
 Read Book
 
-</a>
+</button>
 
 <button
 class="btn">
@@ -116,6 +115,13 @@ Contact
 
 `;
 
-}
+        const readBtn = document.getElementById("readBookBtn");
+        if (readBtn) {
+            readBtn.onclick = () => {
+                router.show("flipbook");
+            };
+        }
+
+    }
 
 }
