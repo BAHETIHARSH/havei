@@ -30,13 +30,11 @@ export default {
 
             </p>
 
-            <button
-                class="btn"
-                id="visitWebsite">
-
-                Visit My Website
-
-            </button>
+         
+            <img
+                class="book-cover"
+                src="${CONFIG.book.letter}"
+                alt="Book Cover">
 
         </div>
 
