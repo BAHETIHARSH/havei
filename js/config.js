@@ -38,7 +38,7 @@ export const CONFIG = {
         coverImage: "images/cover.png",
 
         backCoverImage: "images/cover.png",
-
+        letter:"images/letter.jpg",
         pdf: "assets/book.pdf",
 
         edition: "First Edition",
